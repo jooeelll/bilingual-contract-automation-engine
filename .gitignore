@@ -1,0 +1,17 @@
+# Python environments & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node dependencies & build output
+node_modules/
+frontend/dist/
+
+# Large or confidential corporate documents
+*.pdf
+template.docx
+template.docx.docx
+Grading structure.xlsx
+.env
+*.zip
